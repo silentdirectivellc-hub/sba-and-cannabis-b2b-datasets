@@ -62,10 +62,10 @@ Order full packs or request a Dec 31 itemized invoice: **[https://bm9-ledgerkit.
 
 ## Dataset 2 — NY Cannabis OCM Licensees Registry (`qc_12`)
 
-- **Measured Full Pack Coverage:** `2,703` official New York State Office of Cannabis Management licensed entities pulled directly from NY Open Data (`jskf-tt3q`, portal updated `2026-12-22`).
+- **Measured Full Pack Coverage:** `2,703` official issued New York State Office of Cannabis Management licensed entities pulled directly from NY Open Data (`jskf-tt3q`, portal updated `2026-12-22`; `378` pending un-issued applications without a license number excluded from `3,081` total filings).
 - **Strict Zero-PII Policy:** `primary_contact_name`, `address_line_1`, and `address_line_2` are permanently excluded prior to export. Every field is scanned for emails, phones, and SSNs (`0` violations).
 - **Verified Counts:**
-  - License Status: `2,386` Active · `0` In-Process · `227` Inactive · `89` Amendment Under Review
+  - License Status: `2,386` Active · `227` Inactive · `89` Amendment Under Review · `1` PCA Under Review
   - Operational Status: `1,894` Operationally Active
   - Commercial Websites: `765` licensees with published websites · `741` with DBA names
   - Top License Classes: Retail Dispensary (`589`), Microbusiness (`469`), Processor (`426`), Conditional Retail / CAURD (`379`), Cultivator (`344`), Distributor (`278`)
